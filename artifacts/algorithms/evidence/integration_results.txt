@@ -1,0 +1,12 @@
+PASS normal menu load, alphabetic list, case-insensitive lookup and prerequisite ordering
+PASS cycle with independent and blocked courses produces no partial order
+PASS duplicate ID rejected and previously loaded catalog preserved
+PASS duplicate edge rejected and previously loaded catalog preserved
+PASS missing reference rejected and previously loaded catalog preserved
+PASS self reference rejected and previously loaded catalog preserved
+PASS empty file rejected and previously loaded catalog preserved
+PASS missing title rejected and previously loaded catalog preserved
+PASS malformed row rejected and previously loaded catalog preserved
+PASS BOM, whitespace, lowercase IDs, blank lines, trailing fields and quoted path
+PASS unloaded ordering, invalid menu and missing file handling
+PASS 11 integration scenarios

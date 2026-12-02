@@ -1,0 +1,27 @@
+Welcome to the course planner.
+1. Load Data Structure.
+2. Print Course List.
+3. Print Course.
+9. Exit
+What would you like to do? What is the name of the file? 5 courses were loaded successfully from data/sample_courses.csv.
+1. Load Data Structure.
+2. Print Course List.
+3. Print Course.
+9. Exit
+What would you like to do? Here is a sample schedule:
+CS100, Programming Foundations
+CS200, Data Structures
+CS300, Algorithms
+CS400, Advanced Software
+MAT200, Discrete Mathematics
+1. Load Data Structure.
+2. Print Course List.
+3. Print Course.
+9. Exit
+What would you like to do? What course do you want to know about? CS300, Algorithms
+Prerequisites: CS200, Data Structures; MAT200, Discrete Mathematics
+1. Load Data Structure.
+2. Print Course List.
+3. Print Course.
+9. Exit
+What would you like to do? Thank you for using the course planner!

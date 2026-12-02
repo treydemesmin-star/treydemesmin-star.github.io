@@ -1,0 +1,151 @@
+[
+  {
+    "animal_type": "Dog",
+    "sex_upon_outcome": "Intact Female",
+    "breed": "Labrador Retriever Mix",
+    "age_upon_outcome_in_weeks": 52,
+    "location_lat": 30.27,
+    "location_long": -97.74,
+    "animal_id": "F0",
+    "name": "Fixture 0",
+    "outcome_type": "Adoption"
+  },
+  {
+    "animal_type": "Dog",
+    "sex_upon_outcome": "Intact Female",
+    "breed": "Labrador Retriever Mix",
+    "age_upon_outcome_in_weeks": 52,
+    "location_lat": 30.27,
+    "location_long": -97.74,
+    "animal_id": "F1",
+    "name": "Fixture 1",
+    "outcome_type": "Adoption"
+  },
+  {
+    "animal_type": "Dog",
+    "sex_upon_outcome": "Intact Female",
+    "breed": "Labrador Retriever Mix",
+    "age_upon_outcome_in_weeks": 52,
+    "location_lat": 30.27,
+    "location_long": -97.74,
+    "animal_id": "F2",
+    "name": "Fixture 2"
+  },
+  {
+    "animal_type": "Dog",
+    "sex_upon_outcome": "Intact Female",
+    "breed": "Labrador Retriever Mix",
+    "age_upon_outcome_in_weeks": 52,
+    "location_lat": 30.27,
+    "location_long": -97.74,
+    "animal_id": "F3",
+    "name": "Fixture 3",
+    "outcome_type": ""
+  },
+  {
+    "animal_type": "Dog",
+    "sex_upon_outcome": "Intact Female",
+    "breed": "Labrador Retriever Mix",
+    "age_upon_outcome_in_weeks": 52,
+    "location_lat": 30.27,
+    "location_long": -97.74,
+    "animal_id": "F4",
+    "name": "Fixture 4",
+    "outcome_type": "   "
+  },
+  {
+    "animal_type": "Cat",
+    "sex_upon_outcome": "Intact Female",
+    "breed": "Labrador Retriever Mix",
+    "age_upon_outcome_in_weeks": 52,
+    "location_lat": 30.27,
+    "location_long": -97.74,
+    "animal_id": "CAT",
+    "outcome_type": "Adoption"
+  },
+  {
+    "animal_type": "Dog",
+    "sex_upon_outcome": "Intact Male",
+    "breed": "Labrador Retriever Mix",
+    "age_upon_outcome_in_weeks": 52,
+    "location_lat": 30.27,
+    "location_long": -97.74,
+    "animal_id": "MALE",
+    "outcome_type": "Transfer"
+  },
+  {
+    "animal_type": "Dog",
+    "sex_upon_outcome": "Intact Female",
+    "breed": "Labrador Retriever Mix",
+    "age_upon_outcome_in_weeks": 25,
+    "location_lat": 30.27,
+    "location_long": -97.74,
+    "animal_id": "YOUNG",
+    "outcome_type": "Transfer"
+  },
+  {
+    "animal_type": "Dog",
+    "sex_upon_outcome": "Intact Female",
+    "breed": "Labrador Retriever Mix",
+    "age_upon_outcome_in_weeks": 157,
+    "location_lat": 30.27,
+    "location_long": -97.74,
+    "animal_id": "OLD",
+    "outcome_type": "Transfer"
+  },
+  {
+    "animal_type": "Dog",
+    "sex_upon_outcome": "Intact Female",
+    "breed": "Poodle",
+    "age_upon_outcome_in_weeks": 52,
+    "location_lat": 30.27,
+    "location_long": -97.74,
+    "animal_id": "BREED",
+    "outcome_type": "Transfer"
+  },
+  {
+    "animal_type": "Dog",
+    "sex_upon_outcome": "Intact Male",
+    "breed": "Alaskan Malamute",
+    "age_upon_outcome_in_weeks": 52,
+    "location_lat": 30.27,
+    "location_long": -97.74,
+    "animal_id": "MOUNTAIN",
+    "outcome_type": "Transfer"
+  },
+  {
+    "animal_type": "Dog",
+    "sex_upon_outcome": "Intact Male",
+    "breed": "Doberman Pinscher",
+    "age_upon_outcome_in_weeks": 52,
+    "location_lat": 30.27,
+    "location_long": -97.74,
+    "animal_id": "DISASTER",
+    "outcome_type": "Adoption"
+  },
+  {
+    "animal_type": "Dog",
+    "sex_upon_outcome": "Intact Female",
+    "breed": "Labrador Retriever Mix",
+    "age_upon_outcome_in_weeks": 26,
+    "location_lat": 30.27,
+    "location_long": -97.74,
+    "animal_id": "LOW",
+    "outcome_type": "Adoption"
+  },
+  {
+    "animal_type": "Dog",
+    "sex_upon_outcome": "Intact Female",
+    "breed": "Labrador Retriever Mix",
+    "age_upon_outcome_in_weeks": 156,
+    "location_lat": 30.27,
+    "location_long": -97.74,
+    "animal_id": "HIGH",
+    "outcome_type": "Adoption"
+  },
+  {
+    "animal_id": "UNKNOWN",
+    "animal_type": null,
+    "outcome_type": null
+  }
+]

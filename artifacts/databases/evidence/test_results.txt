@@ -1,0 +1,19 @@
+test_01_water_summary_matches_manual_counts (__main__.DatabaseChecks.test_01_water_summary_matches_manual_counts) ... ok
+test_02_other_filters_and_reset (__main__.DatabaseChecks.test_02_other_filters_and_reset) ... ok
+test_03_reject_untrusted_selections (__main__.DatabaseChecks.test_03_reject_untrusted_selections) ... ok
+test_04_real_database_enforces_read_only (__main__.DatabaseChecks.test_04_real_database_enforces_read_only) ... ok
+test_05_crud_and_safe_selectors (__main__.DatabaseChecks.test_05_crud_and_safe_selectors) ... ok
+test_06_empty_results_and_failure_are_distinct (__main__.DatabaseChecks.test_06_empty_results_and_failure_are_distinct) ... ok
+test_07_coordinates_and_application (__main__.DatabaseChecks.test_07_coordinates_and_application) ... C:\Users\treyd\OneDrive\Documents\ChatGPT\CS 499\.work\m4_deps\dash\development\base_component.py:159: DeprecationWarning: 
+The dash_table.DataTable will be removed from the builtin dash components in a future major version.
+We recommend using dash-ag-grid as a replacement. Install with `pip install dash[ag-grid]`.
+
+  self._validate_deprecation()
+ok
+test_08_original_crud_baseline (__main__.DatabaseChecks.test_08_original_crud_baseline) ... ok
+test_09_query_plan_and_benchmark (__main__.DatabaseChecks.test_09_query_plan_and_benchmark) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 5.041s
+
+OK

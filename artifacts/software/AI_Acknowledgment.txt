@@ -1,0 +1,8 @@
+AI contribution acknowledgment
+CS 499 Milestone Two | Java contact service | November 14, 2026
+
+The four original CS 320 Java files were supplied from Reynold Demesmin's prior coursework.
+
+OpenAI ChatGPT (Codex) used the existing enhancement plan and code review to implement the repository interface and in-memory storage, add defensive copying and validated updates, revise and extend JUnit tests, configure Maven and JaCoCo, run verification, package the files, and draft the technical narrative. The new implementation, tests, and narrative received substantive AI assistance. The narrative describes observed design issues and measured results. Reynold confirmed the two learning points in the personal reflection. ChatGPT drafted the wording from those points.
+
+This acknowledgment accompanies CS499_Contact_Service.zip and CS499_Contact_Service_Narrative.docx as a separate file. Include it whenever sharing these materials for instructor review. Consult the instructor about acceptable use before submitting any AI-generated material for credit.

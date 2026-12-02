@@ -1,0 +1,1 @@
+I used OpenAI ChatGPT to help implement and test the database enhancement, analyze query plans and measured results, draft and revise the narrative, and organize the project files. The original CS 340 code was supplied from my prior coursework. The reflection discusses learning points inferred from the enhancement and should be checked against my own experience before submission.

@@ -1,0 +1,5 @@
+CS100,Programming Foundations
+CS200,Data Structures,CS100
+MAT200,Discrete Mathematics
+CS300,Algorithms,CS200,MAT200
+CS400,Advanced Software,CS300

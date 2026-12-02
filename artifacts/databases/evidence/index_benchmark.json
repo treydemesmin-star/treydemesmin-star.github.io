@@ -1,0 +1,110 @@
+{
+  "mongo_version": "9.0.4",
+  "fixture_records": 20000,
+  "before": {
+    "returned": 200,
+    "documents_examined": 20000,
+    "keys_examined": 0,
+    "read_median_ms": 6.197799999881681,
+    "indexed_field_update_median_ms": 117.61090000027252,
+    "winning_plan": {
+      "isCached": false,
+      "stage": "COLLSCAN",
+      "filter": {
+        "$and": [
+          {
+            "animal_type": {
+              "$eq": "Dog"
+            }
+          },
+          {
+            "sex_upon_outcome": {
+              "$eq": "Intact Female"
+            }
+          },
+          {
+            "age_upon_outcome_in_weeks": {
+              "$lte": 156
+            }
+          },
+          {
+            "age_upon_outcome_in_weeks": {
+              "$gte": 26
+            }
+          },
+          {
+            "breed": {
+              "$in": [
+                "Chesapeake Bay Retriever",
+                "Labrador Retriever Mix",
+                "Newfoundland"
+              ]
+            }
+          }
+        ]
+      },
+      "nss": "cs499_verify_07d442a1a6164fe980facfe868fd06d3.benchmark",
+      "direction": "forward"
+    },
+    "total_index_bytes": 4096
+  },
+  "after": {
+    "returned": 200,
+    "documents_examined": 200,
+    "keys_examined": 200,
+    "read_median_ms": 1.373900000089634,
+    "indexed_field_update_median_ms": 215.81930000002103,
+    "winning_plan": {
+      "isCached": false,
+      "stage": "FETCH",
+      "nss": "cs499_verify_07d442a1a6164fe980facfe868fd06d3.benchmark",
+      "inputStage": {
+        "stage": "IXSCAN",
+        "nss": "cs499_verify_07d442a1a6164fe980facfe868fd06d3.benchmark",
+        "keyPattern": {
+          "animal_type": 1,
+          "sex_upon_outcome": 1,
+          "breed": 1,
+          "age_upon_outcome_in_weeks": 1
+        },
+        "indexName": "rescue_filter",
+        "isMultiKey": false,
+        "multiKeyPaths": {
+          "animal_type": [],
+          "sex_upon_outcome": [],
+          "breed": [],
+          "age_upon_outcome_in_weeks": []
+        },
+        "isUnique": false,
+        "isSparse": false,
+        "isPartial": false,
+        "indexVersion": 2,
+        "direction": "forward",
+        "indexBounds": {
+          "animal_type": [
+            "[\"Dog\", \"Dog\"]"
+          ],
+          "sex_upon_outcome": [
+            "[\"Intact Female\", \"Intact Female\"]"
+          ],
+          "breed": [
+            "[\"Chesapeake Bay Retriever\", \"Chesapeake Bay Retriever\"]",
+            "[\"Labrador Retriever Mix\", \"Labrador Retriever Mix\"]",
+            "[\"Newfoundland\", \"Newfoundland\"]"
+          ],
+          "age_upon_outcome_in_weeks": [
+            "[26, 156]"
+          ]
+        }
+      }
+    },
+    "total_index_bytes": 114688
+  },
+  "repetitions": 11,
+  "matching_records": 200,
+  "summary_rows": 1,
+  "record_bson_bytes": 48088,
+  "summary_bson_bytes": 64,
+  "index_name": "rescue_filter",
+  "notes": "Read and indexed-field update medians are client elapsed milliseconds. Identical 20,000-row fixture and water query. Eleven repeats after one read warm-up; fixture generation excluded. Index storage reflects collStats at measurement time."
+}

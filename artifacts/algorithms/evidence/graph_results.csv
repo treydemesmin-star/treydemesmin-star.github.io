@@ -1,0 +1,6 @@
+PASS: 12 graph cases including empty, chain, diamond, disconnected, cycle, self reference, missing reference, duplicate ID and edge.
+All valid results checked for membership, uniqueness and every edge.
+courses,edges,median_microseconds,repetitions
+100,99,19.700,21
+1000,999,208.600,21
+10000,9999,2210.000,21

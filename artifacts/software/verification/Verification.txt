@@ -1,0 +1,25 @@
+Contact service verification — November 14, 2026
+
+Reproduce the enhanced build with JDK 17 or later and Maven 3.9.
+From enhanced/ run: mvn verify
+JUnit reports: target/surefire-reports/
+Coverage: target/site/jacoco/index.html
+
+Baseline: 28 tests passed. Enhanced: 33 tests passed. Neither suite had failures,
+errors, or skips. Verified with Maven 3.9.11, JUnit Jupiter 5.10.2 and JaCoCo 0.8.12.
+The attached CSV gives the executed line and branch counts.
+
+Acceptance criteria and evidence
+- Valid creation, deletion, field updates, duplicates and missing IDs:
+  ContactServiceTest. The successful add now compares all five fields and count.
+- Original null, length, identifier and phone rules: ContactTest.
+- Neither an input nor a lookup can change stored data: changesToInputAndLookupDoNotReachStorage.
+- Invalid final field leaves all five stored values intact: invalidFinalFieldLeavesEntireRecordIntact.
+- Maximum field lengths, leading phone zeros, and a detached update result:
+  updateAcceptsExactLimitsAndReturnsDetachedContact.
+- Updating a missing ID cannot insert: fullUpdateRequiresAnExistingContact.
+- Failed replace and duplicate insert preserve storage:
+  repositoryRejectsMissingReplacementAndPreservesDuplicateRecord.
+
+Review question: Does keeping the mutable Contact API justify the cost of copying
+on storage and retrieval? The component targets single-process, sequential use.

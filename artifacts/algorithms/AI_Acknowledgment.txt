@@ -1,0 +1,1 @@
+OpenAI ChatGPT assisted with developing the C++ enhancement, creating and running tests, analyzing the measured results, drafting the narrative, and preparing the files. The original CS 300 source was supplied from prior coursework. The reflection discusses learning points inferred from the implementation and should be reviewed for agreement with my own understanding.

@@ -1,0 +1,13 @@
+Verified November 29, 2026
+Python 3.12.14
+MongoDB 9.0.4
+Windows x64, AMD Ryzen 7 8700F
+Authenticated isolated local instance on loopback
+pymongo==4.20.2
+dash==4.5.2
+dash-leaflet==1.1.3
+plotly==7.2.0
+
+Dash reports that its built-in DataTable is deprecated for a future major release.
+The pinned version passed the HTTP layout and callback tests.
+No browser screenshot or external map tile rendering was verified.
