@@ -121,13 +121,31 @@ class DatabaseChecks(unittest.TestCase):
             "output":key,"outputs":[{"id":"animals","property":"data"},
                 {"id":"summary","property":"data"},{"id":"status","property":"children"},
                 {"id":"animals","property":"selected_rows"}],
-            "inputs":[{"id":"selection","property":"value","value":"water"}],
+            "inputs":[{"id":"selection","property":"value","value":"water"},
+                      {"id":"refresh","property":"n_clicks","value":1}],
             "state":[],"changedPropIds":["selection.value"]})
         self.assertEqual(response.status_code,200)
         payload=response.get_json()["response"]
         self.assertEqual(len(payload["animals"]["data"]),7)
         self.assertEqual(sum(x["count"] for x in payload["summary"]["data"]),7)
         self.assertNotIn("_id",payload["animals"]["data"][0])
+
+    def test_changed_totals_are_withheld_until_refresh(self):
+        with patch.object(self.reader, "read", return_value=[]):
+            rows, summary, status = dashboard_data(self.reader, "water")
+            self.assertEqual((rows, summary), ([], []))
+            self.assertIn("Refresh", status)
+        rows, summary, status = dashboard_data(self.reader, "water")
+        self.assertEqual(len(rows), 7)
+        self.assertEqual(sum(group["count"] for group in summary), 7)
+
+    def test_empty_status_and_invalid_selection(self):
+        with patch.object(self.reader, "read", return_value=[]), patch.object(
+                self.reader, "rescue_summary", return_value=[]):
+            self.assertEqual(dashboard_data(self.reader, "water"),
+                             ([], [], "No animals match this selection."))
+        self.assertEqual(dashboard_data(self.reader, {"$ne": "water"}),
+                         ([], [], "Select a listed rescue specialization."))
 
     def test_08_original_crud_baseline(self):
         import importlib.util

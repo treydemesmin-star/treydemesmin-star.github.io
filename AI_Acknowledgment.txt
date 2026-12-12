@@ -1,0 +1,1 @@
+I used OpenAI ChatGPT and Codex to help plan and implement enhancements, write and run tests, analyze results, draft and revise the self-assessment and narratives, and assemble the portfolio. I recorded the narration for the code review. AI assistance also supported the script, editing, and video assembly.

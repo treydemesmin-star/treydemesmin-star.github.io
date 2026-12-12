@@ -5,8 +5,8 @@
     "returned": 200,
     "documents_examined": 20000,
     "keys_examined": 0,
-    "read_median_ms": 6.197799999881681,
-    "indexed_field_update_median_ms": 117.61090000027252,
+    "read_median_ms": 5.524899999727495,
+    "indexed_field_update_median_ms": 122.56849999994301,
     "winning_plan": {
       "isCached": false,
       "stage": "COLLSCAN",
@@ -43,7 +43,7 @@
           }
         ]
       },
-      "nss": "cs499_verify_07d442a1a6164fe980facfe868fd06d3.benchmark",
+      "nss": "cs499_verify_057923576b12470fa782db1e915500df.benchmark",
       "direction": "forward"
     },
     "total_index_bytes": 4096
@@ -52,15 +52,15 @@
     "returned": 200,
     "documents_examined": 200,
     "keys_examined": 200,
-    "read_median_ms": 1.373900000089634,
-    "indexed_field_update_median_ms": 215.81930000002103,
+    "read_median_ms": 0.8797000000413391,
+    "indexed_field_update_median_ms": 212.50310000004902,
     "winning_plan": {
       "isCached": false,
       "stage": "FETCH",
-      "nss": "cs499_verify_07d442a1a6164fe980facfe868fd06d3.benchmark",
+      "nss": "cs499_verify_057923576b12470fa782db1e915500df.benchmark",
       "inputStage": {
         "stage": "IXSCAN",
-        "nss": "cs499_verify_07d442a1a6164fe980facfe868fd06d3.benchmark",
+        "nss": "cs499_verify_057923576b12470fa782db1e915500df.benchmark",
         "keyPattern": {
           "animal_type": 1,
           "sex_upon_outcome": 1,

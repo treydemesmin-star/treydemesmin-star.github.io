@@ -128,7 +128,7 @@ execution also requires its former JupyterDash environment and a configured
 database. Enhanced execution and tests use the documented standalone environment.
 
 OpenAI ChatGPT assisted with implementation, testing, analysis and documentation.
-The narrative and separate acknowledgment accompany the technical ZIP.
+The narrative and acknowledgment accompany the technical ZIP.
 
 ## Technical references
 
@@ -138,3 +138,7 @@ The narrative and separate acknowledgment accompany the technical ZIP.
   https://www.mongodb.com/docs/manual/tutorial/analyze-query-plan/
 - MongoDB built-in roles  
   https://www.mongodb.com/docs/manual/reference/built-in-roles/
+
+## Final review, December 12, 2026
+
+The final suite has 11 tests. A successful empty selection has its own message. If the two reads return different totals, the dashboard hides both sets of results until the user refreshes. This check does not establish snapshot consistency for changes that preserve counts. The final run used a synthetic benchmark and the 15 animal fixture.

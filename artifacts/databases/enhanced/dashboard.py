@@ -31,9 +31,15 @@ def dashboard_data(shelter, selection):
         projection = dict.fromkeys(FIELDS, 1)
         projection["_id"] = 0
         records = shelter.read(query, projection)
+        if sum(group["count"] for group in summary) != len(records):
+            return [], [], "The totals changed while loading. Refresh to retrieve current results."
+        if not records:
+            return [], [], "No animals match this selection."
         return records, summary, f"{len(records):,} matching animal records"
-    except (ValueError, DatabaseUnavailable) as error:
-        return [], [], str(error)
+    except ValueError:
+        return [], [], "Select a listed rescue specialization."
+    except DatabaseUnavailable:
+        return [], [], "Database request failed. Check the connection and account permissions."
 
 
 def create_app(shelter):
@@ -45,6 +51,7 @@ def create_app(shelter):
             {"label": label, "value": value} for label, value in [
                 ("All animals", "reset"), ("Water rescue", "water"),
                 ("Mountain rescue", "mountain"), ("Disaster rescue", "disaster")]]),
+        html.Button("Refresh results", id="refresh", n_clicks=0),
         html.P(id="status", role="status"),
         html.H2("Animal and outcome summary"),
         html.P("Summary uses the rescue selection above. Table filters apply to the animal table and breed chart."),
@@ -61,8 +68,8 @@ def create_app(shelter):
 
     @app.callback(Output("animals", "data"), Output("summary", "data"),
                   Output("status", "children"), Output("animals", "selected_rows"),
-                  Input("selection", "value"))
-    def refresh(selection):
+                  Input("selection", "value"), Input("refresh", "n_clicks"))
+    def refresh(selection, _clicks):
         records, summary, status = dashboard_data(shelter, selection)
         return records, summary, status, []
 
